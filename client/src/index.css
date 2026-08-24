@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Tailwind v4 auto-detects content and injects base/utilities via the import
+   above. Add any global tweaks below. */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #f8fafc; /* slate-50 */
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
